@@ -1,27 +1,401 @@
 <!doctype html>
-<html lang="en">
+<html lang="fr">
   <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>ZERARGA Mohamed Tayeb | Portfolio</title>
-    <style>
-      body { background-color: #020617; }
-    </style>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Mohamed Tayeb Zerarga | INSA Lyon</title>
+    <meta
+      name="description"
+      content="Élève ingénieur à l’INSA Lyon. Projets, expériences et CV en réseaux, cloud et télécommunications."
+    />
+    <link rel="stylesheet" href="css/style.css" />
+    <script defer src="js/main.js"></script>
   </head>
   <body>
-    <div id="root">
-      <div style="height: 100vh; display: flex; align-items: center; justify-content: center; color: #94a3b8; font-family: sans-serif;">
-        Loading Portfolio...
+    <header>
+      <div class="wrap bar">
+        <a class="brand" href="#about"
+          ><em>&gt;_</em> ZERARGA<span>.M.T</span></a
+        >
+        <nav id="links"></nav>
+        <div class="tools">
+          <button id="lang" aria-label="English">FR / EN</button
+          ><button id="theme"></button
+          ><button
+            id="menu"
+            aria-controls="links"
+            aria-expanded="false"
+            aria-label="Menu"
+          >
+            ☰
+          </button>
+        </div>
       </div>
-    </div>
-    <script>
-      window.onerror = function(msg, url, line, col, error) {
-        document.getElementById('root').innerHTML = '<div style="color: #ef4444; padding: 20px; font-family: sans-serif;">' +
-          '<strong>Error loading portfolio:</strong><br>' + msg + '</div>';
-        return false;
-      };
-    </script>
-    <script type="module" src="/src/main.tsx"></script>
+    </header>
+    <main class="wrap">
+      <section id="about">
+        <div class="intro">
+          <div
+            class="badge"
+            data-en="Seeking an internship or a work-study position"
+          >
+            En recherche de stage ou d’alternance
+          </div>
+          <div class="identity">
+            <img src="assets/photo.png" alt="Mohamed Tayeb Zerarga" />
+            <h1>ZERARGA<br /><span>Mohamed Tayeb</span></h1>
+          </div>
+          <div class="role" data-en="Telecommunications engineering student">
+            Élève ingénieur en télécommunications
+          </div>
+          <div class="meta">
+            INSA Lyon <i>·</i> Lyon, France <i>·</i>
+            <span data-en="4th year">4ᵉ année</span>
+          </div>
+          <h2 class="small" data-en="Profile">Profil</h2>
+          <p
+            data-en="At Algérie Télécom’s national operations centre, I saw how engineers monitor a network across an entire country. At INSA Lyon, I’m exploring the same question on a smaller scale. I built a private cloud to track service health and I’m testing a LoRaWAN probe to measure radio signal quality."
+          >
+            Au centre national de supervision d’Algérie Télécom, j’ai découvert
+            comment les ingénieurs surveillent un réseau à l’échelle d’un pays.
+            À l’INSA Lyon, j’explore cette question à mon échelle. J’ai créé un
+            mini-cloud pour suivre la santé de mes services et je teste une
+            sonde LoRaWAN pour mesurer la qualité du signal radio.
+          </p>
+          <p
+            class="availability"
+            data-en="Available across France for an internship of at least three months from April 2027. Also open to work-study opportunities."
+          >
+            Disponible partout en France pour un stage de trois mois minimum dès
+            avril 2027. Je suis aussi ouvert aux offres d’alternance.
+          </p>
+          <div class="actions">
+            <a class="primary" href="#projects" data-en="View my projects →"
+              >Voir mes projets →</a
+            ><a href="#contact" data-en="Contact me">Me contacter</a
+            ><a href="https://github.com/MTzerarga300">GitHub ↗</a
+            ><a href="https://www.linkedin.com/in/mohamed-tayeb-zerarga/"
+              >LinkedIn ↗</a
+            >
+          </div>
+        </div>
+        <aside class="card">
+          <div class="row">
+            <label for="cv-choice" data-en="Choose a CV">Choisir un CV</label
+            ><small id="format">PDF · FR</small>
+          </div>
+          <select id="cv-choice">
+            <option value="cv-cloud-devops" data-en="Cloud &amp; DevOps">
+              Cloud &amp; DevOps
+            </option>
+            <option value="cv" data-en="Networks &amp; Cybersecurity">
+              Réseaux &amp; Cybersécurité
+            </option>
+            <option
+              value="cv-telecom-radio"
+              data-en="Telecommunications &amp; Radio"
+            >
+              Télécommunications &amp; Radio
+            </option>
+          </select>
+          <div class="scan">
+            <img id="qr" src="assets/cv-cloud-devops.png" alt="QR code" /><small
+              data-en="Scan to open on your phone"
+              >Scanner pour ouvrir sur mobile</small
+            >
+          </div>
+          <div class="actions">
+            <a
+              class="primary"
+              id="view"
+              href="cv-cloud-devops.pdf"
+              target="_blank"
+              rel="noopener"
+              data-en="View CV ↗"
+              >Voir le CV ↗</a
+            ><a
+              class="outline"
+              id="download"
+              href="cv-cloud-devops.pdf"
+              download
+              data-en="Download ↓"
+              >Télécharger ↓</a
+            >
+          </div>
+        </aside>
+      </section>
+      <section id="education">
+        <h2 data-en="Education">Parcours académique</h2>
+        <div class="grid">
+          <article class="card">
+            <div class="row">
+              <a class="logo" href="https://www.insa-lyon.fr/"
+                ><img src="assets/insa.png" alt="INSA Lyon" /></a
+              ><small data-en="Sep 2026 – Present"
+                >Sept. 2026 – Aujourd’hui</small
+              >
+            </div>
+            <h3>INSA Lyon</h3>
+            <b data-en="Telecommunications, Services and Applications"
+              >Télécommunications, Services et Usages</b
+            >
+            <p data-en="I entered INSA Lyon directly in the fourth year of its telecommunications engineering degree. My focus on network architecture and distributed systems is preparing me to design digital infrastructure that balances performance, security and scalability.">Admis directement en quatrième année à l’INSA Lyon, je prépare le diplôme d’ingénieur en télécommunications. Ma spécialisation en architecture des réseaux et des systèmes distribués m’amène à concevoir des infrastructures numériques en tenant compte de leur performance, de leur sécurité et de leur capacité à évoluer.</p>
+          </article>
+          <article class="card">
+            <div class="row">
+              <a class="logo" href="https://www.ensttic.dz/"
+                ><img src="assets/ensttic.png" alt="ENSTTIC" /></a
+              ><small>2022 – 2026</small>
+            </div>
+            <h3>ENSTTIC · Oran</h3>
+            <b data-en="National School of Telecommunications and ICT"
+              >École nationale supérieure des télécommunications et des TIC</b
+            >
+            <p data-en="Four years of engineering studies at ENSTTIC in Oran gave me a strong scientific foundation in both telecommunications and computer science. This combination allows me to analyse communication systems as a whole, from signal transmission to network architecture.">Mes quatre années de formation d’ingénieur à l’ENSTTIC d’Oran m’ont donné une solide base scientifique à la croisée des télécommunications et de l’informatique. Cette double approche me permet de comprendre un système de communication dans son ensemble, de la transmission du signal à l’architecture des réseaux.</p>
+          </article>
+        </div>
+      </section>
+      <section id="internships">
+        <h2 data-en="Experience">Expériences professionnelles</h2>
+        <div class="line">
+          <small data-en="July 2026 · Béjaïa">Juillet 2026 · Béjaïa</small>
+          <div>
+            <h3 data-en="Optical infrastructure">Infrastructures optiques</h3>
+            <b>Algérie Télécom · CMSO</b>
+            <p
+              data-en="Helped restore a fibre link after an outage. Spliced fibre under supervision and checked the link using an optical time-domain reflectometer (OTDR)."
+            >
+              Après une coupure, j’ai participé au rétablissement d’une liaison
+              optique. J’ai réalisé une soudure de fibre sous supervision, puis
+              contrôlé la liaison par réflectométrie (OTDR).
+            </p>
+          </div>
+        </div>
+        <div class="line">
+          <small data-en="Aug – Sep 2025 · Algiers"
+            >Août – sept. 2025 · Alger</small
+          >
+          <div>
+            <h3 data-en="Transport networks and monitoring">
+              Réseaux de transport et supervision
+            </h3>
+            <b data-en="Algérie Télécom · Headquarters and Ben Aknoun NOC"
+              >Algérie Télécom · Direction générale et NOC de Ben Aknoun</b
+            >
+            <p
+              data-en="At headquarters, I studied the DWDM backbone and observed a microwave link simulation in CHIRplus_TC. At the national operations centre, I tested a Huawei CLI configuration, checked interfaces and monitored alarms with the engineers using Zabbix and Cacti."
+            >
+              À la direction générale, j’ai étudié le réseau dorsal DWDM et
+              observé une simulation de liaison hertzienne sous CHIRplus_TC. Au
+              NOC national, j’ai testé une configuration en CLI Huawei, vérifié
+              les interfaces et suivi les alarmes avec les ingénieurs sur Zabbix
+              et Cacti.
+            </p>
+          </div>
+        </div>
+        <div class="line">
+          <small data-en="August 2023 · Sétif">Août 2023 · Sétif</small>
+          <div>
+            <h3 data-en="Transport networks">Réseaux de transport</h3>
+            <b>Algérie Télécom · EMRT</b>
+            <p
+              data-en="Engineers introduced me to the equipment used at the transmission centre and the regional centre, and explained its role in the operator’s transport network."
+            >
+              Avec les ingénieurs de l’EMRT, j’ai découvert les équipements du
+              centre de transmission et du centre régional ainsi que leur rôle
+              dans le réseau de transport de l’opérateur.
+            </p>
+          </div>
+        </div>
+      </section>
+      <section id="projects">
+        <h2 data-en="Selected projects">Projets techniques</h2>
+        <div class="grid">
+          <article class="card">
+            <small>01 / CLOUD</small>
+            <h3 data-en="Private cloud">Mini-cloud personnel</h3>
+            <p
+              data-en="I deployed a car rental app with Docker Compose, then migrated it to k3s. My GitLab pipeline builds and scans two images with Trivy. Prometheus alerts me if disk usage exceeds 85% for a minute."
+            >
+              J’ai déployé une application de location de voitures avec Docker
+              Compose, puis migré les services vers k3s. Mon pipeline GitLab
+              construit et analyse deux images avec Trivy. Prometheus me
+              prévient si le disque dépasse 85 % d’occupation pendant une
+              minute.
+            </p>
+            <a
+              href="https://github.com/MTzerarga300/agence-location-cloud"
+              data-en="View source on GitHub ↗"
+              >Voir le code sur GitHub ↗</a
+            >
+          </article>
+          <article class="card">
+            <small>02 / RADIO</small>
+            <h3 data-en="LoRaWAN monitoring probe">
+              Sonde de surveillance LoRaWAN
+            </h3>
+            <p
+              data-en="I lead simulations and tests on Raspberry Pi with a LoRadar concentrator. I compare signal strength (RSSI), signal-to-noise ratio (SNR) and spreading factor across captured frames."
+            >
+              Je pilote les simulations et les essais sur Raspberry Pi avec un
+              concentrateur LoRadar. Je compare la puissance reçue (RSSI), le
+              rapport signal sur bruit (SNR) et le facteur d’étalement des
+              trames captées.
+            </p>
+            <b data-en="INSA Lyon · Team of four · In progress"
+              >INSA Lyon · Équipe de quatre · En cours</b
+            >
+          </article>
+          <article class="card">
+            <small>03 / PYTHON</small>
+            <h3>Net-Scanner</h3>
+            <p
+              data-en="I developed a Python tool that inventories active hosts and services on a network and generates an HTML report."
+            >
+              J’ai développé un outil Python qui recense les hôtes et services
+              actifs d’un réseau et génère un rapport HTML.
+            </p>
+            <a
+              href="https://github.com/MTzerarga300/Net-Scanner"
+              data-en="View source on GitHub ↗"
+              >Voir le code sur GitHub ↗</a
+            >
+          </article>
+          <article class="card">
+            <small>04 / IP</small>
+            <h3 data-en="Enterprise network simulation">
+              Simulation d’un réseau d’entreprise
+            </h3>
+            <p
+              data-en="I set up VLANs, enabled STP, configured routing with OSPF and RIP, and filtered traffic using access control lists."
+            >
+              J’ai créé les VLAN, activé STP, configuré le routage OSPF et RIP,
+              puis filtré les flux avec des listes de contrôle d’accès.
+            </p>
+            <b>ENSTTIC · Cisco Packet Tracer</b>
+          </article>
+        </div>
+      </section>
+      <section id="skills">
+        <h2 data-en="Skills and languages">Compétences et langues</h2>
+        <div class="grid">
+          <div>
+            <h3 data-en="Networking and security">Réseaux et sécurité</h3>
+            <p>
+              TCP/IP · VLAN · STP · OSPF · RIP · ACL · VPN · Wireshark · GNS3 ·
+              Huawei CLI
+            </p>
+          </div>
+          <div>
+            <h3>Cloud &amp; DevOps</h3>
+            <p>
+              Ubuntu Server · Docker · Kubernetes · Helm · GitLab CI/CD · Trivy
+              · Prometheus · Grafana
+            </p>
+          </div>
+          <div>
+            <h3 data-en="Telecommunications and radio">
+              Télécommunications et radio
+            </h3>
+            <p>LoRaWAN · DWDM · OTN · FTTH · GPON · OTDR · MATLAB · Octave</p>
+          </div>
+          <div>
+            <h3 data-en="Programming">Programmation</h3>
+            <p>Python · Bash · C · Java · JavaScript · PHP · SQL · Git</p>
+          </div>
+        </div>
+        <div class="languages">
+          <div>
+            <img src="assets/8.png" alt="TCF" /><span data-en="French · C2"
+              >Français · C2</span
+            >
+          </div>
+          <div>
+            <img src="assets/ef.svg" alt="EF SET" /><span data-en="English · C2"
+              >Anglais · C2</span
+            >
+          </div>
+          <div data-en="Arabic and Tamazight · Native">
+            Arabe et tamazight · Langues maternelles
+          </div>
+        </div>
+      </section>
+      <section id="certifications">
+        <h2 data-en="Certifications and training">
+          Certifications et formations
+        </h2>
+        <div class="certs">
+          <div class="card">
+            <small>Oracle · 2025</small>
+            <h3>Oracle Cloud Infrastructure Foundations</h3>
+          </div>
+          <a class="card" href="assets/4.png" target="_blank" rel="noopener"
+            ><small>Huawei ICT Academy · 2025</small>
+            <h3>HCIA-Datacom V1.0 ↗</h3></a
+          >
+          <a class="card" href="assets/3.png" target="_blank" rel="noopener"
+            ><small>Huawei ICT Academy · 2025</small>
+            <h3>HCIA-Security V4.0 ↗</h3></a
+          >
+          <a class="card" href="assets/5.png" target="_blank" rel="noopener"
+            ><small>Huawei ICT Academy · 2025</small>
+            <h3>HCIA-Cloud Computing V5.5 ↗</h3></a
+          >
+          <a class="card" href="assets/6.png" target="_blank" rel="noopener"
+            ><small>Huawei ICT Academy · 2025</small>
+            <h3>Overview of AI ↗</h3></a
+          >
+          <a
+            class="card"
+            href="freecodecamp-frontend-cert.png"
+            target="_blank"
+            rel="noopener"
+            ><small>freeCodeCamp · 2023</small>
+            <h3>Responsive Web Design ↗</h3></a
+          >
+        </div>
+      </section>
+      <section id="contact" class="card grid">
+        <div>
+          <small>CONTACT / LYON, FRANCE</small>
+          <h2 data-en="Let's build something together.">
+            Construisons un projet ensemble.
+          </h2>
+          <p
+            data-en="I’m looking for an internship of at least three months from April 2027 or a work-study position in networking, cybersecurity, cloud or telecommunications. Based in Lyon, I’m available across France."
+          >
+            Je recherche un stage de trois mois minimum dès avril 2027 ou une
+            alternance en réseaux, cybersécurité, cloud ou télécommunications.
+            Basé à Lyon, je suis mobile dans toute la France.
+          </p>
+          <a href="mailto:tayebzerarga0@gmail.com">tayebzerarga0@gmail.com</a>
+        </div>
+        <form action="https://formspree.io/f/xzdknonn" method="post">
+          <label
+            ><span data-en="Name">Nom</span
+            ><input name="name" autocomplete="name" required /></label
+          ><label
+            ><span data-en="Email">Adresse e-mail</span
+            ><input
+              type="email"
+              name="email"
+              autocomplete="email"
+              required /></label
+          ><label
+            >Message<textarea
+              rows="4"
+              name="message"
+              required
+            ></textarea></label
+          ><button class="primary" data-en="Send message →">
+            Envoyer le message →</button
+          ><output aria-live="polite"></output>
+        </form>
+      </section>
+      <footer>
+        © 2026 Mohamed Tayeb Zerarga
+        <a href="#about" data-en="Back to top ↑">Retour en haut ↑</a>
+      </footer>
+    </main>
   </body>
 </html>
-
